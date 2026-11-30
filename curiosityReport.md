@@ -102,6 +102,23 @@ describe("login", () => {
       const result = await login(VALID_EMAIL, VALID_PASSWORD, repo);
       expect(result).not.toHaveProperty("passwordHash");
     });
+   
+   // ---------- Wrong email or password ----------
+
+  describe("with invalid credentials", () => {
+    it("rejects a wrong password", async () => {
+      await expect(login(VALID_EMAIL, "wrong-password", repo)).rejects.toMatchObject({
+        code: "INVALID_CREDENTIALS",
+        message: "Invalid email or password.",
+      });
+    });
+
+    it("rejects an unregistered email", async () => {
+      await expect(login("nobody@example.com", VALID_PASSWORD, repo)).rejects.toMatchObject({
+        code: "INVALID_CREDENTIALS",
+        message: "Invalid email or password.",
+      });
+    });
 ```
 
 This could be a perfect example. When a programmer simply asks the AI to generate a test to see if their project works, one might think this is sufficient; however, these test are very limited about what they prove. 
