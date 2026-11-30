@@ -1,5 +1,8 @@
 # The Impact of AI on QA & DevOps: Skills Software Engineers Need Today.
 
+## Why this topic?
+With the rise of artificial intelligence (AI), there has been a great deal of uncertainty about how the tech industry will change, how software engineering jobs will be affected, and how to stay competitive. For this reason I decided to reasearch what is currently happening, the skills that companies need from their employees and how to become a better software engineer. I feel this is a great time to be a software engineer, with the ability to create more, work faster and focus on solving important problems in the world. I also believe that uncertainty and fear can be replace with knowledge and skills that will help us in the future. 
+
 ## Why Do Software Engineers Need More Skills Today?
 
 Since the advent of artificial intelligence, there have been significant changes across all industries, especially in the tech sector. This undoubtedly brings new opportunities but also its own challenges. According to an article published by DORA 2025, 90% of the professionals surveyed (software engineers) stated that they use AI as part of their work, 80% believe it has increased their productivity, and 30% reported having little or no confidence in AI-generated code. This revealed the need for critical validation skills.
