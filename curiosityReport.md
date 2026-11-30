@@ -15,7 +15,7 @@ According to the DORA article, three of the most important and necessary skills 
 
 ## Strong Version Control Practices
 
-The use of artificial intelligence has also dramatically increased code generation for making changes, testing, improvements, updates, etc. The large amount of code generated and the speed at which these changes occur have made it essential to master version control. Undoubtedly, systems like GitHub facilitate this and have the potential to manage versions of complex projects. 
+The use of artificial intelligence has also dramatically increased code generation for making changes, testing, improvements, updates, etc. The large amount of code generated and the speed at which these changes occur have made it essential to master version control. Undoubtedly, systems like Git facilitate this and have the potential to manage versions of complex projects. 
 
 Some of the practices engineers must master are:
 
