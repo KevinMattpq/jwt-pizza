@@ -54,7 +54,7 @@ The article argues that it is not disappearing but rather evolving, noting that 
 
  
 
-1. Does more AI-generated code mean more bugs in production?
+2. Does more AI-generated code mean more bugs in production?
 
 The article argues that it depends more on “review and testing discipline” than on the use of AI. On the other hand, it states that “Teams that maintain or strengthen their testing and review processes alongside AI-assisted development report being able to manage the increased rate of change,” while those that do not face delays. 
 
