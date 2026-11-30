@@ -5,7 +5,7 @@ With the rise of artificial intelligence (AI), there has been a great deal of un
 
 ## Why Do Software Engineers Need More Skills Today?
 
-Since the advent of artificial intelligence, there have been significant changes across all industries, especially in the tech sector. This undoubtedly brings new opportunities but also its own challenges. According to an article published by DORA 2025, 90% of the professionals surveyed (software engineers) stated that they use AI as part of their work, 80% believe it has increased their productivity, and 30% reported having little or no confidence in AI-generated code. This revealed the need for critical validation skills.
+Since the rise of artificial intelligence (2022 "Boom"), there have been significant changes across all industries, especially in the tech sector. This undoubtedly brings new opportunities but also its own challenges. According to an article published by DORA 2025, 90% of the professionals surveyed (software engineers) stated that they use AI as part of their work, 80% believe it has increased their productivity, and 30% reported having little or no confidence in AI-generated code. This revealed the need for critical validation skills.
 
 ## What skills do software engineers need today as AI is implemented into their processes?
 
